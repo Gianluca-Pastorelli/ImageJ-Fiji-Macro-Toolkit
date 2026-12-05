@@ -1,7 +1,11 @@
 # WISPR: ImageJ/Fiji Macro Toolkit
 
-A collection of ImageJ/Fiji macros for batch image stitching, processing, spatial registration, and file conversion. Designed to simplify and automate repetitive workflows for scientific imaging, with particular applications in spectral imaging and chemical mapping.
-Requires [ImageJ](https://imagej.nih.gov/ij/) or [Fiji](https://fiji.sc/)
+A collection of ImageJ/Fiji macros for batch image stitching, processing, spatial registration, and file conversion. Developed to simplify and automate repetitive workflows in scientific imaging, with particular applications in spectral imaging and chemical mapping.
+
+The macros are written in ImageJ Macro Language (IJM) and are designed to run in [Fiji](https://fiji.sc/), an open-source distribution of ImageJ.
+
+**Introduction and tutorials:**  
+https://rpackagelab.blogspot.com/2026/12/introducing-wispr-toolbox-for-batch.html
 
 ## Macros
 
